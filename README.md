@@ -1,0 +1,50 @@
+# brain-creator
+
+A Claude Code skill that builds and maintains an **AI Brain**: a folder of Markdown files tracking all your projects, ideas, tools, skills, plugins, MCP servers and hooks, so every session starts with full context.
+
+Un skill Claude Code qui construit et maintient un **cerveau IA** : un dossier de fichiers Markdown qui centralise l'état de tous tes projets, idées et outils.
+
+## What it does
+
+- **Setup**: asks for one or more folders containing your projects, scans them (stack, state, git activity, docs, `.claude` config, MCP servers, hooks) and creates the `AI-Brain/` folder with an `INDEX.md` and one sheet per project and tool.
+- **Per-project update**: refreshes only the project you are in.
+- **Global update**: rescans every configured folder and reports what changed.
+- **Trigger phrase**: "mets à jour le brain" / "update brain".
+
+## Install
+
+Copy the two folders into your Claude Code config directory:
+
+```
+skills/brain-creator/   ->  ~/.claude/skills/brain-creator/
+commands/*.md           ->  ~/.claude/commands/
+```
+
+On Windows, `~` is `C:\Users\<you>`. Restart Claude Code afterwards.
+
+## Usage
+
+| Command | Effect |
+|---|---|
+| `/brain-creator` | First-time setup on a new machine |
+| `/brain-update` | Update the current project only |
+| `/brain-update <path>` | Add a path to the brain and scan it |
+| `/brain-update-all` | Full rescan of every configured folder |
+
+## Resulting structure
+
+```
+AI-Brain/
+├── config.json     scanned folders and exclusions
+├── INDEX.md        global index
+├── projects/       one sheet per project
+├── ideas/          ideas in incubation
+├── tools/          skills, plugins, MCP servers, hooks
+└── archive/        finished or abandoned projects
+```
+
+Sheets are written in French by default. Edit `skills/brain-creator/references/templates.md` and the language rule in `SKILL.md` to change that.
+
+## License
+
+MIT
