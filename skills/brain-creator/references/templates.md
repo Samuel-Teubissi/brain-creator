@@ -141,6 +141,37 @@ starting structure and fill in based on what the scan discovers.
 
 ---
 
+## Discussion Journal (_TEMPLATE.md in discussions/)
+
+```markdown
+# {Sujet de la discussion}
+
+> **Outil** : {Claude Code / Claude / ChatGPT / Cursor...} ({app desktop, terminal, web})
+> **Discussion** : {titre ou sujet}
+> **Date** : {date}
+> **Projets** : {liens vers les fiches}
+
+## Prompt initial
+
+> {cité mot pour mot, ou marqué (reconstitué)}
+
+## Déroulé
+
+| Prompt | Résultat obtenu |
+|--------|-----------------|
+| {demande} | {ce qui a été produit} |
+
+## Résultats & livrables
+
+{Fichiers, liens, décisions}
+
+## Ouvert / non vérifié
+
+- {point}
+```
+
+---
+
 ## config.json
 
 ```json

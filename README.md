@@ -9,6 +9,8 @@ Un skill Claude Code qui construit et maintient un **cerveau IA** : un dossier d
 - **Setup**: asks for one or more folders containing your projects, scans them (stack, state, git activity, docs, `.claude` config, MCP servers, hooks) and creates the `AI-Brain/` folder with an `INDEX.md` and one sheet per project and tool.
 - **Per-project update**: refreshes only the project you are in.
 - **Global update**: rescans every configured folder and reports what changed.
+- **Discussion journal**: every update records the current AI discussion (tool, prompts, results).
+- **Unified context**: `CONTEXTE.md` is rebuilt as one document to hand to any AI.
 - **Trigger phrase**: "mets à jour le brain" / "update brain".
 
 ## Install
@@ -37,6 +39,8 @@ On Windows, `~` is `C:\Users\<you>`. Restart Claude Code afterwards.
 AI-Brain/
 ├── config.json     scanned folders and exclusions
 ├── INDEX.md        global index
+├── CONTEXTE.md     unified context, generated
+├── discussions/    one journal per AI discussion
 ├── projects/       one sheet per project
 ├── ideas/          ideas in incubation
 ├── tools/          skills, plugins, MCP servers, hooks

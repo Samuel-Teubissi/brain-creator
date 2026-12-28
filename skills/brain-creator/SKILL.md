@@ -86,6 +86,9 @@ Create the following structure:
 AI-Brain/
 ├── config.json          ← scan configuration
 ├── INDEX.md             ← global index with links to every fiche
+├── CONTEXTE.md          ← unified context, generated
+├── discussions/         ← one journal per AI discussion
+│   └── _TEMPLATE.md
 ├── projects/            ← one Markdown fiche per project
 │   └── _TEMPLATE.md
 ├── ideas/               ← ideas in incubation
@@ -252,10 +255,48 @@ a project root), only update that project's fiche:
 
 1. Read `config.json` to find the brain path
 2. Scan just the current project
-3. Update its fiche and INDEX.md
-4. Show a focused summary
+3. Update its fiche
+4. Record the discussion journal, then update INDEX.md and CONTEXTE.md
+5. Show a focused summary
 
 This is faster and appropriate for end-of-session updates.
+
+---
+
+## Discussion journal (every brain update)
+
+File scans show what the code is; they miss why it got there. So every brain
+update (per-project or global) also records the current conversation, before
+touching INDEX.md.
+
+Write `discussions/<YYYY-MM-DD>-<slug>.md` from the discussion template:
+
+- **Origin**: the AI tool used (Claude Code, Claude, ChatGPT, Cursor...), the
+  surface, the discussion title or subject, the date.
+- **Prompts**: the initial prompt quoted word for word, then each later prompt
+  that changed direction, each paired with the result it actually produced.
+- **Results**: files, links, decisions, and what remains unverified or open.
+- **Projects**: links to every project fiche concerned (one discussion can
+  serve several).
+
+Rules:
+- One file per discussion. If this discussion already has one, extend it.
+- If earlier turns were summarized or are no longer visible, mark the prompt as
+  "(reconstitué)" instead of presenting it as a quote.
+- Never copy secrets, tokens, one-time codes, passwords or e-mail addresses.
+- If the user pastes or names a discussion from another tool, record it the
+  same way with that tool as origin. Do not invent discussions you cannot see.
+
+## Unified context (CONTEXTE.md)
+
+After the journal, rebuild `CONTEXTE.md` at the root of the brain: the single
+document to hand to any AI so it knows the context of any number of projects.
+It is generated from the fiches and the journals, so never edit it by hand.
+
+For each project: goal, stack, current state, next steps, key decisions, then
+its discussions (date, tool, initial prompt, result, link). Add a short
+"Transversal" section for discussions about tools or several projects. Keep
+each project under about 30 lines so the whole file stays loadable.
 
 ---
 
