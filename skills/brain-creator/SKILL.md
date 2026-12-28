@@ -248,6 +248,18 @@ After scanning, display a summary:
 
 ---
 
+## Option: conversation tracking band (first setup only)
+
+After the summary of a **first setup**, and only if the sibling skill
+`suivi-discussion-setup` exists and the machine runs Windows, tell the user in
+their language that an optional add-on can be installed: a band above the Claude
+Code prompt (prompt count, files generated in the discussion, a button to update
+the brain). Offer it once and install nothing without a clear yes. On yes, use
+the `suivi-discussion-setup` skill, then present its `GUIDE.md`. On no, say they
+can ask for it later. Never offer it during ordinary updates.
+
+---
+
 ## Per-project mode
 
 When running inside a specific project (the working directory is a project, not

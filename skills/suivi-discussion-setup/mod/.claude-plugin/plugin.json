@@ -1,0 +1,6 @@
+{
+  "name": "suivi-discussion",
+  "version": "0.1.0",
+  "description": "Bandeau de suivi : prompts, fichiers générés, brain, Progress Tracker",
+  "types": "./types/index.d.ts"
+}

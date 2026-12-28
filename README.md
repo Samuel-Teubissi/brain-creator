@@ -13,6 +13,12 @@ Un skill Claude Code qui construit et maintient un **cerveau IA** : un dossier d
 - **Unified context**: `CONTEXTE.md` is rebuilt as one document to hand to any AI.
 - **Trigger phrase**: "mets à jour le brain" / "update brain".
 
+## Optional: conversation tracking band (Windows)
+
+`suivi-discussion-setup` installs a band above the Claude Code prompt: prompt count, files generated in the discussion, a button to update the brain and, if you choose, a button to open an app. It needs a Claude Code version with mod support. Its interface and guide are in French (a few panel labels in English).
+
+To install it, copy `skills/suivi-discussion-setup/` to `~/.claude/skills/suivi-discussion-setup/`, then ask Claude to "install the tracking band". `brain-creator` also offers it at the end of a first setup.
+
 ## Install
 
 Copy the two folders into your Claude Code config directory:
