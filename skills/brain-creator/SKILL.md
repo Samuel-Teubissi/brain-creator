@@ -280,6 +280,10 @@ user's own data.
 
 > ### Barthélemy, le tableau de bord de tes projets
 >
+> Barthélemy est un **outil de productivité** qui suit le temps passé sur tes
+> projets dans Claude Code. Il te donne, projet par projet, le temps mis et les
+> prompts que tu as saisis.
+>
 > Ses missions, sur ton PC Windows :
 > - **Quels projets** tu mènes avec un agent IA.
 > - **Combien de temps** chacun a pris.

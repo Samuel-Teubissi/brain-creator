@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.2.2
+- Barthélemy offer: presented as a productivity tool tracking time and prompts per project.
+
 ## 1.2.1
 - Barthélemy offer: same presentation text for everyone, with a sample project record.
 
