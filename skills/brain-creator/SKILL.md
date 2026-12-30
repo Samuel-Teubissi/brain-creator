@@ -274,16 +274,47 @@ these hold:
 - `%LOCALAPPDATA%\Programs\BarthelemyServeur\barthelemy.cmd` does not exist;
 - `config.json` has no `barthelemy_offered` key.
 
-In the user's language, say in a few lines what it is and what installing does:
+Show the text below **word for word** (translate it faithfully only if the
+user does not write in French). Never replace the sample figures with the
+user's own data.
 
-- it downloads the latest GitHub Release and checks its SHA-256;
-- it needs Node.js 24 or newer;
-- the program goes to `%LOCALAPPDATA%\Programs\BarthelemyServeur`, its data to
-  `%APPDATA%\Barthelemy`;
-- it creates shortcuts, turns on start with Windows and opens the dashboard;
-- Claude Code hooks are not installed; the app asks for them itself.
+> ### Barthélemy, le tableau de bord de tes projets
+>
+> Ses missions, sur ton PC Windows :
+> - **Quels projets** tu mènes avec un agent IA.
+> - **Combien de temps** chacun a pris.
+> - **Ce que tu as demandé** : chaque demande saisie, avec sa date, son heure et
+>   sa durée.
+> - **Où en est** chaque projet, et **quand** tu as travaillé dessus.
+>
+> Exemple (données fictives) :
+>
+> **Projet « site-boulangerie »** : 3 h 12 min, 14 demandes, 3 sessions
+>
+> | Date et heure | Demande saisie | Durée |
+> |---|---|---|
+> | 12/03 09:14 | « Crée la page d'accueil » | 18 min |
+> | 12/03 10:02 | « Ajoute le formulaire de commande » | 25 min |
+> | 13/03 14:30 | « Corrige l'affichage sur mobile » | 7 min |
+>
+> Le temps compté est celui où l'agent travaille sur tes demandes, de l'envoi à
+> la fin de la réponse, attentes d'autorisation comprises. Ta lecture et ta
+> réflexion entre deux demandes ne sont pas comptées.
+>
+> Les conversations Claude Code encore présentes sur ton PC peuvent être
+> importées. Les données restent sur ta machine, sauf quand l'application appelle
+> `claude -p` pour rédiger des résumés.
+>
+> **L'installation** télécharge la dernière version depuis GitHub (empreinte
+> SHA-256 vérifiée), demande Node.js 24 ou plus récent, place le programme dans
+> `%LOCALAPPDATA%\Programs\BarthelemyServeur` et les données dans
+> `%APPDATA%\Barthelemy`, crée des raccourcis, active le démarrage avec Windows
+> et ouvre le tableau de bord. Les hooks de Claude Code, qui enregistrent les
+> nouvelles demandes, ne s'installent que depuis l'application, avec ton accord.
+>
+> **Veux-tu installer Barthélemy ?**
 
-Then ask. Once the user has answered, set `"barthelemy_offered": "<ISO date>"`
+Once the user has answered, set `"barthelemy_offered": "<ISO date>"`
 in `config.json`, so it is offered once. Without an answer, write nothing.
 
 Install nothing without a clear yes. On yes, run in PowerShell:

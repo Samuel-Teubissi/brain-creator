@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.2.1
+- Barthélemy offer: same presentation text for everyone, with a sample project record.
+
 ## 1.2.0
 - Optional Barthélemy dashboard (Windows), offered once at setup or on a brain update.
 
