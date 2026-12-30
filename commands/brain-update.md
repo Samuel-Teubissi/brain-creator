@@ -6,3 +6,5 @@ Utilise le skill `brain-creator` en **mode per-project** : ne scanne que le proj
 
 Arguments optionnels : $ARGUMENTS
 Si des chemins sont fournis, traite chacun comme un projet (ou un dossier de projets) à ajouter au brain : ajoute-le à `project_roots` dans `config.json`, scanne uniquement ce chemin, crée ses fiches et mets à jour `INDEX.md`. Dans ce cas, ne scanne pas le projet courant, sauf s'il est lui-même dans la liste.
+
+Termine par la vérification de nouvelle version décrite dans le skill (« New version check »).

@@ -11,6 +11,7 @@ Un skill Claude Code qui construit et maintient un **cerveau IA** : un dossier d
 - **Global update**: rescans every configured folder and reports what changed.
 - **Discussion journal**: every update records the current AI discussion (tool, prompts, results).
 - **Unified context**: `CONTEXTE.md` is rebuilt as one document to hand to any AI.
+- **New version notice**: each update checks GitHub for a newer version and asks before installing it. Copies installed before 1.1.0 need one manual reinstall.
 - **Trigger phrase**: "mets à jour le brain" / "update brain".
 
 ## Optional: conversation tracking band (Windows)
