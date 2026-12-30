@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.2.0
+- Optional Barthélemy dashboard (Windows), offered once at setup or on a brain update.
+
 ## 1.1.0
 - Version check on every brain update, with an update offer.
 - Discussion journal and unified `CONTEXTE.md`.

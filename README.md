@@ -20,6 +20,10 @@ Un skill Claude Code qui construit et maintient un **cerveau IA** : un dossier d
 
 To install it, copy `skills/suivi-discussion-setup/` to `~/.claude/skills/suivi-discussion-setup/`, then ask Claude to "install the tracking band". `brain-creator` also offers it at the end of a first setup.
 
+## Optional: Barthélemy dashboard (Windows)
+
+[Barthélemy](https://github.com/Samuel-Teubissi/barthelemy) is a local dashboard of the projects you run with an AI agent. `brain-creator` offers it once, at setup or on a brain update, and installs it only if you agree. It needs Node.js 24 or newer.
+
 ## Install
 
 Copy the two folders into your Claude Code config directory:

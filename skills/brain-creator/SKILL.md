@@ -260,6 +260,47 @@ can ask for it later. Never offer it during ordinary updates.
 
 ---
 
+## Option: Barthélemy dashboard (setup and updates)
+
+Barthélemy is a local Windows dashboard of the projects run with an AI agent
+(which projects, how much time, where they stand):
+https://github.com/Samuel-Teubissi/barthelemy
+
+Offer it at the end of a **first setup**, after the tracking band offer, or at
+the end of a **brain update**, after the version check. Offer it only if all of
+these hold:
+
+- the machine runs Windows;
+- `%LOCALAPPDATA%\Programs\BarthelemyServeur\barthelemy.cmd` does not exist;
+- `config.json` has no `barthelemy_offered` key.
+
+In the user's language, say in a few lines what it is and what installing does:
+
+- it downloads the latest GitHub Release and checks its SHA-256;
+- it needs Node.js 24 or newer;
+- the program goes to `%LOCALAPPDATA%\Programs\BarthelemyServeur`, its data to
+  `%APPDATA%\Barthelemy`;
+- it creates shortcuts, turns on start with Windows and opens the dashboard;
+- Claude Code hooks are not installed; the app asks for them itself.
+
+Then ask. Once the user has answered, set `"barthelemy_offered": "<ISO date>"`
+in `config.json`, so it is offered once. Without an answer, write nothing.
+
+Install nothing without a clear yes. On yes, run in PowerShell:
+
+```powershell
+irm https://github.com/Samuel-Teubissi/barthelemy/releases/latest/download/install.ps1 -OutFile "$env:TEMP\barthelemy-install.ps1"; powershell -ExecutionPolicy Bypass -File "$env:TEMP\barthelemy-install.ps1"
+```
+
+Report the real output. If it fails (Node.js missing, download error), say why
+and do not install anything else to work around it without asking. Uninstall:
+`barthelemy.cmd uninstall` in the program folder, then delete that folder.
+
+If the user asks for Barthélemy later, the same steps apply even when
+`barthelemy_offered` is set.
+
+---
+
 ## Per-project mode
 
 When running inside a specific project (the working directory is a project, not
